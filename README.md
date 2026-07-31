@@ -39,3 +39,37 @@ inventario-python/
 ```
 
 ---
+
+## 📊 Fluxo do programa
+```text
+O programa executa as seguintes etapas:
+
+1- Carrega os dados do arquivo inventory.csv.
+2- Cria uma lista contendo os nomes dos produtos.
+3- Exibe a lista original.
+4- Remove o produto Cheesy Chompers.
+5- Exibe a lista atualizada.
+6- Recebe um novo carregamento de produtos.
+7- Converte os novos produtos em uma lista utilizando split().
+8- Adiciona os novos itens ao inventário utilizando extend().
+9- Exibe o inventário atualizado.
+10- Cria três identificadores de produtos utilizando tuplas.
+```
+---
+
+## 📌 Conceitos de Python praticados
+
+- Importação de bibliotecas
+- Manipulação de arquivos CSV
+- DataFrames com Pandas
+- Listas
+- Métodos remove()
+- Métodos extend()
+- Método split()
+- Strings
+- Tuplas
+- Impressão de dados no console
+
+---
+
+
