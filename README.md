@@ -73,7 +73,7 @@ O programa executa as seguintes etapas:
 ---
 
 ## 📝 Código Principal
-
+```text
 import pandas as pd
 
 #Carregamento do inventário e conversão para lista
@@ -92,7 +92,7 @@ inventory.extend(new_items)
 product_id1 = ("Salmon Snacks", "Small")
 product_id2 = ("Cheesy Chompers", "Medium")
 product_id3 = ("Peanut Butter Biscuits", "Large")
-
+```
 ---
 
 ## 📈 Exemplo de saída
