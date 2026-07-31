@@ -20,4 +20,21 @@ Este projeto faz parte dos meus estudos em desenvolvimento Python e tem como foc
 
 ---
 
+## 🛠️ Tecnologias utilizadas
+Python 3
+Pandas
+PyCharm
 
+---
+
+## 📂 Estrutura do projeto
+```text
+inventario-python/
+│
+├── inventory.csv
+├── main.py
+└── README.md
+
+```
+
+---
