@@ -8,3 +8,16 @@ Este projeto faz parte dos meus estudos em desenvolvimento Python e tem como foc
 
 ---
 
+## 🚀 Funcionalidades
+
+- Leitura de um arquivo CSV utilizando Pandas.
+- Conversão de uma coluna do DataFrame para uma lista.
+- Remoção de um item específico do inventário.
+- Inclusão de novos produtos utilizando o método extend().
+- Conversão de uma string em lista com split().
+- Criação de identificadores de produtos utilizando tuplas.
+- Exibição do inventário atualizado no console.
+
+---
+
+
