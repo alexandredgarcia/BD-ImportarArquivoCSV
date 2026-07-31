@@ -2,7 +2,7 @@
 import pandas as pd
 
 # Carregue o inventário a partir do arquivo CSV.
-inventory_df = pd.read_csv('/Users/alexa/Desktop/CURSO PYTHON/CURSO COURSERA MICROSOFT/TESTE/inventory.csv')
+inventory_df = pd.read_csv('caminho_do_arquivo/inventory.csv')
 
 
 # Extraia os nomes dos produtos do DataFrame e armazene-os em uma lista.
