@@ -21,9 +21,10 @@ Este projeto faz parte dos meus estudos em desenvolvimento Python e tem como foc
 ---
 
 ## 🛠️ Tecnologias utilizadas
-Python 3
-Pandas
-PyCharm
+
+- Python 3
+- Pandas
+- PyCharm
 
 ---
 
@@ -32,7 +33,7 @@ PyCharm
 inventario-python/
 │
 ├── inventory.csv
-├── main.py
+├── produtos.py
 └── README.md
 
 ```
