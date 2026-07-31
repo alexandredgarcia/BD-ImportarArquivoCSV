@@ -1,4 +1,4 @@
-🛒 Produtos
+## 🛒 Produtos
 
 Este projeto foi desenvolvido em Python com o objetivo de praticar manipulação de dados utilizando a biblioteca Pandas e estruturas nativas da linguagem, como listas, strings e tuplas. É um gerenciamento simples de inventário com Python e Pandas.
 
