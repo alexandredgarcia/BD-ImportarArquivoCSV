@@ -121,3 +121,20 @@ Product IDs:
 ```
 
 ---
+
+## 💡 Possíveis melhorias
+
+Como evolução deste projeto, algumas funcionalidades podem ser adicionadas:
+
+- Inserção de produtos pelo usuário.
+- Exclusão de produtos por código.
+- Atualização automática do arquivo CSV.
+- Busca de produtos por nome.
+- Controle de quantidade em estoque.
+- Interface gráfica ou interface web.
+- Tratamento de exceções para produtos inexistentes.
+- Organização do código em funções.
+
+---
+
+
