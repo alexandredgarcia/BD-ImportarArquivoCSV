@@ -72,4 +72,52 @@ O programa executa as seguintes etapas:
 
 ---
 
+## 📝 Código Principal
 
+import pandas as pd
+
+#Carregamento do inventário e conversão para lista
+inventory_df = pd.read_csv('inventory.csv')
+inventory = inventory_df['product_name'].tolist()
+
+#Remoção de item
+inventory.remove('Cheesy Chompers')
+
+#Adição de novos itens a partir de uma string
+new_items_str = "Squeaky Sausages, Tuna Tidbits, Crunchy Carrots"
+new_items = new_items_str.split(", ")
+inventory.extend(new_items)
+
+#Criação de IDs de produtos com tuplas
+product_id1 = ("Salmon Snacks", "Small")
+product_id2 = ("Cheesy Chompers", "Medium")
+product_id3 = ("Peanut Butter Biscuits", "Large")
+
+---
+
+## 📈 Exemplo de saída
+```text
+Lista original:
+['Salmon Snacks', 'Cheesy Chompers', 'Peanut Butter Biscuits']
+
+Remoção do elemento Cheesy Chompers:
+['Salmon Snacks', 'Peanut Butter Biscuits']
+
+Chegou um novo carregamento de iguarias gourmet!
+
+['Squeaky Sausages', 'Tuna Tidbits', 'Crunchy Carrots']
+
+Lista atualizada:
+['Salmon Snacks',
+ 'Peanut Butter Biscuits',
+ 'Squeaky Sausages',
+ 'Tuna Tidbits',
+ 'Crunchy Carrots']
+
+Product IDs:
+('Salmon Snacks', 'Small')
+('Cheesy Chompers', 'Medium')
+('Peanut Butter Biscuits', 'Large')
+```
+
+---
